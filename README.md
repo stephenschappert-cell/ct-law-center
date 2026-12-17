@@ -1,2 +1,3 @@
-# ct-law-center
-Connecticut Real Estate Law Center™ static site for Cloudflare Pages
+# Connecticut Real Estate Law Center™
+
+Static site for Cloudflare Pages.
